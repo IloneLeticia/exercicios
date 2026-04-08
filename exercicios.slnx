@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ConsoleApp1/controle de vendas.csproj" />
+  <Project Path="ConsoleApp2/peso das caixas.csproj" />
+  <Project Path="lalau/idades de alunos.csproj" />
+  <Project Path="temperaturas/temperaturas.csproj" />
+</Solution>

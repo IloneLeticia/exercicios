@@ -1,0 +1,11 @@
+{
+  "solution": {
+    "path": "..\\exercicios.slnx",
+    "projects": [
+      "ConsoleApp1\\controle de vendas.csproj",
+      "ConsoleApp2\\peso das caixas.csproj",
+      "lalau\\idades de alunos.csproj",
+      "temperaturas\\temperaturas.csproj"
+    ]
+  }
+}
